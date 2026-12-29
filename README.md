@@ -1,6 +1,6 @@
 # Tramuntana
 
-![Leuchtturm am Cap de Formentor mit dem Fahrerfeld](tramuntana.jpg)
+![Rennradfahrer im Sprint am Hafen von Andratx](tramuntana.jpg)
 
 Ein Radrennen in sieben Etappen durch die Serra de Tramuntana auf Mallorca. Von Formentor über Sa Calobra, Puig Major, Sóller, Deià und Estellencs bis zum Hafen von Andratx, auf Strecken nach echten Karten- und Höhendaten.
 
