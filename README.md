@@ -10,19 +10,23 @@ Trailer und Bilder: https://www.missinglink.de/tramuntana/
 
 ## Download
 
-Beide Dateien stehen unter **Releases**. Es ist jeweils eine einzige Datei, eine Installation ist nicht nötig.
+Die Dateien für Windows stehen unter [Tramuntana 1.2](https://github.com/missinglink-hh/tramuntana/releases/tag/v1.2), die für den Mac unter [Tramuntana 1.2 für den Mac](https://github.com/missinglink-hh/tramuntana/releases/tag/v1.2-mac).
 
 | Datei | Für wen | Größe |
 |---|---|---|
 | `Tramuntana.exe` | PCs mit Intel- oder AMD-Prozessor. Im Zweifel diese nehmen. | rund 1,3 GB |
 | `Tramuntana-Snapdragon.exe` | Laptops mit Snapdragon-Prozessor. Läuft dort flüssiger. | rund 1,3 GB |
+| `Tramuntana-Mac.zip` | Macs mit Apple-Chip, M1 oder neuer. | rund 1,3 GB |
 
 Beim ersten Start kann Windows vor einem unbekannten Programm warnen, weil die Datei nicht signiert ist. Dann auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken.
+
+Auf dem Mac die ZIP-Datei entpacken und „Tramuntana“ in den Ordner „Programme“ ziehen. macOS blockiert den ersten Start. Danach in den Systemeinstellungen unter „Datenschutz & Sicherheit“ ganz unten auf „Dennoch öffnen“ klicken.
 
 ## Voraussetzungen
 
 - Windows 10 oder 11, 64 Bit
 - Grafik mit DirectX 12 und rund 4 GB Grafikspeicher, eigenem oder gemeinsam genutztem
+- oder ein Mac mit Apple-Chip, getestet mit einem M2 unter macOS 27.2
 
 Entwickelt und getestet auf einem Laptop mit Snapdragon X Elite. Auf einem PC mit Intel- oder AMD-Prozessor ist das Spiel noch nicht geprüft. Ruckelt es, in den Einstellungen die Grafik auf „Spiel“ stellen.
 
@@ -41,7 +45,7 @@ Entwickelt und getestet auf einem Laptop mit Snapdragon X Elite. Auf einem PC mi
 
 ## Duell zu zweit
 
-Beide PCs müssen im selben Heimnetz sein und dieselbe Version des Spiels haben. Im Hauptmenü „Duell“ wählen, eine Person erstellt das Rennen, die andere tritt bei. Fragt die Windows-Firewall nach, den Zugriff für private Netzwerke erlauben.
+Beide Rechner müssen im selben Heimnetz sein und dieselbe Version des Spiels haben. Im Hauptmenü „Duell“ wählen, eine Person erstellt das Rennen, die andere tritt bei. Fragt die Windows-Firewall nach, den Zugriff für private Netzwerke erlauben. Auf dem Mac den Zugriff auf das lokale Netzwerk erlauben.
 
 ## Rechte und Quellen
 
