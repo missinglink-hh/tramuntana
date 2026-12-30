@@ -10,7 +10,7 @@ Trailer und Bilder: https://www.missinglink.de/tramuntana/
 
 ## Download
 
-Die Dateien für Windows stehen unter [Tramuntana 1.2](https://github.com/missinglink-hh/tramuntana/releases/tag/v1.2), die für den Mac unter [Tramuntana 1.2 für den Mac](https://github.com/missinglink-hh/tramuntana/releases/tag/v1.2-mac).
+Alle Dateien stehen unter [Releases](https://github.com/missinglink-hh/tramuntana/releases/latest).
 
 | Datei | Für wen | Größe |
 |---|---|---|
