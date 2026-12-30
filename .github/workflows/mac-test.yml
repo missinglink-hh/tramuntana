@@ -9,7 +9,7 @@ jobs:
   start:
     strategy:
       fail-fast: false
-      matrix: {rechner: [macos-15-intel]}
+      matrix: {rechner: [macos-15, macos-26, macos-latest]}
     runs-on: ${{ matrix.rechner }}
     timeout-minutes: 30
     steps:
